@@ -1,0 +1,6 @@
+{
+  "p0_phys_offset": "0x80000000",
+  "p0_kernel_phys_load": "0xc7800000",
+  "target_device_path": "/dev/uinput",
+  "direct_root_cpu": 7
+}
