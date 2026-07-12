@@ -11,8 +11,7 @@ CORE_SRCS := \
   src/util.c \
   src/slide.c \
   src/fops.c \
-  src/pipe.c \
-  src/root.c
+  src/pipe.c
 PRELOAD_SRCS := $(CORE_SRCS) src/preload.c src/su_blob.S
 
 .DEFAULT_GOAL := preload
