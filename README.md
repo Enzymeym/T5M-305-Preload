@@ -6,12 +6,7 @@
 6.12.23-android16-5-g75e9b1c7ae7c-abogki463945075-4k
 ```
 
-已测试固件：
-
-```text
-OS3.0.313.0.WPBCNXM
-OS3.0.315.0.WPBCNXM
-```
+使用该内核的小米17、Pro以及Ultra系列已验证全部可用。
 
 ## Profile
 
