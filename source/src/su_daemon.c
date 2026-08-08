@@ -1,3 +1,11 @@
+/*
+ * 作者：酶游明 (Enzymeym)
+ * 酷安：Enzymeym
+ * 项目：popsicle - su 守护进程 (Unix Domain Socket)
+ * 适配：T5M (dash) / aarch64
+ * 许可证：AGPL-3.0（GNU Affero General Public License v3），详见根目录 LICENSE
+ * 仅供安全研究与教育用途，禁止非法使用
+ */
 #define _GNU_SOURCE
 
 #include <errno.h>
